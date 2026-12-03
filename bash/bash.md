@@ -28,6 +28,9 @@ curl --proto '=https' --tlsv1.2 -LsSf https://setup.atuin.sh | sh
 
 # starship is a minimalistic, fast and customizable prompt
 winget install --id Starship.Starship --source winget
+
+# psmux is a native Windows tmux clone
+winget install psmux
 ```
 
 ### Create the symlinks
@@ -41,6 +44,8 @@ ln -sf ~/Documents/dev/dotfiles/bash/.bash_profile ~/.bash_profile
 ln -sf ~/Documents/dev/dotfiles/bash/.inputrc ~/.inputrc
 ln -sf ~/Documents/dev/dotfiles/.config/atuin/atuin.toml ~/.config/atuin/atuin.toml
 ln -sf ~/Documents/dev/dotfiles/.config/starship.toml ~/.config/starship.toml
+mkdir -p ~/.config/psmux
+ln -sf ~/Documents/dev/dotfiles/.config/psmux/psmux.conf ~/.config/psmux/psmux.conf
 ```
 
 > `MSYS=winsymlinks:nativestrict` makes `ln -s` create real Windows symlinks instead of silently copying the files.
